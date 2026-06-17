@@ -9,8 +9,8 @@
 
 :root {
   /* Colors */
-  --bg-primary: #fdf6f0;
-  --bg-secondary: #fff9f5;
+  --bg-primary: #f0f7f2;
+  --bg-secondary: #f5faf6;
   --bg-card: rgba(255, 255, 255, 0.85);
   --bg-card-hover: rgba(255, 255, 255, 0.95);
   --bg-input: rgba(0, 0, 0, 0.04);
@@ -20,26 +20,26 @@
   --text-secondary: #6e6b82;
   --text-muted: #9a97a8;
 
-  --accent-primary: #a5b4fc;
-  --accent-secondary: #c4b5fd;
-  --accent-pink: #f9a8d4;
-  --accent-green: #a7f3d0;
-  --accent-orange: #fde68a;
-  --accent-red: #fca5a5;
-  --accent-blue: #93c5fd;
+  --accent-primary: #86c9a8;
+  --accent-secondary: #b0dcc5;
+  --accent-pink: #d4b8e0;
+  --accent-green: #b8e0c8;
+  --accent-orange: #f5e6c8;
+  --accent-red: #f0c8c8;
+  --accent-blue: #a8d4e0;
 
-  --gradient-primary: linear-gradient(135deg, #a5b4fc, #c4b5fd, #f9a8d4);
-  --gradient-warm: linear-gradient(135deg, #fde68a, #fca5a5);
-  --gradient-cool: linear-gradient(135deg, #93c5fd, #a5b4fc);
-  --gradient-green: linear-gradient(135deg, #a7f3d0, #93c5fd);
+  --gradient-primary: linear-gradient(135deg, #86c9a8, #b0dcc5, #b8e0c8);
+  --gradient-warm: linear-gradient(135deg, #f5e6c8, #f0c8c8);
+  --gradient-cool: linear-gradient(135deg, #a8d4e0, #86c9a8);
+  --gradient-green: linear-gradient(135deg, #b8e0c8, #a8d4e0);
 
   --border-subtle: rgba(0, 0, 0, 0.06);
-  --border-active: rgba(165, 180, 252, 0.6);
+  --border-active: rgba(134, 201, 168, 0.6);
 
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
   --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.1);
-  --shadow-glow: 0 0 30px rgba(165, 180, 252, 0.2);
+  --shadow-glow: 0 0 30px rgba(134, 201, 168, 0.2);
 
   --radius-sm: 10px;
   --radius-md: 14px;
@@ -638,19 +638,19 @@ body {
 }
 
 .breakfast-fill {
-  background: linear-gradient(90deg, #fde68a, #fef9c3);
+  background: linear-gradient(90deg, #f5e6c8, #fcf0dc);
 }
 
 .lunch-fill {
-  background: linear-gradient(90deg, #a7f3d0, #d1fae5);
+  background: linear-gradient(90deg, #b8e0c8, #d1efe0);
 }
 
 .dinner-fill {
-  background: linear-gradient(90deg, #a5b4fc, #c7d2fe);
+  background: linear-gradient(90deg, #86c9a8, #b0dcc5);
 }
 
 .snack-fill {
-  background: linear-gradient(90deg, #f9a8d4, #fce7f3);
+  background: linear-gradient(90deg, #d4b8e0, #e6d6ed);
 }
 
 .meal-bar-value {
